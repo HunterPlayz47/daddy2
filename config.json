@@ -1,0 +1,68 @@
+{
+  "colors": {
+    "nameColor": "rgb(255,75,75)",
+    "nameOpacity": 1,
+    "descriptionColor": "rgba(255,255,255,0.9)",
+    "descriptionOpacity": 0.85,
+    "profileCard": { "color": "rgba(20,20,20,0.85)", "opacity": 0.35, "blur": 20 },
+    "musicPlayer": { "color": "rgba(15,15,15,0.85)", "opacity": 0.35, "blur": 20 }
+  },
+  "personal": {
+    "name": "Zakir.exe",
+    "introText": "Click ;-;",
+    "description": "Invincible",
+    "location": "Faislabad, Pakistan",
+    "profileImage": "https://cdn.discordapp.com/avatars/1010153798154588262/020a78e2fb6e12cfceba9ef120b0ece3.png?size=1024"
+  },
+  "badges": [
+    { "name": "Nitro", "icon": "badges/nitro.webp" },
+    { "name": "Boost", "icon": "badges/boost.webp" },
+    { "name": "Staff", "icon": "badges/staff.webp" }
+  ],
+  "music": {
+    "enabled": true,
+    "title": "Empire Phonk",
+    "url": "songs/song.mp3",
+    "duration": 154,
+    "albumCover": "images/album_cover.png"
+  },
+  "social": [
+    {
+      "name": "youtube",
+      "url": "https://youtu.be/lrHIILVqb8c?si=L-1Yh-kFUufVh0Ng",
+      "icon": "https://static.vecteezy.com/system/resources/previews/018/930/572/non_2x/youtube-logo-youtube-icon-transparent-free-png.png"
+    },
+    {
+      "name": "discord",
+      "url": "https://discord.gg/9jPTJB4XgY",
+      "icon": "https://static.vecteezy.com/system/resources/previews/018/930/718/non_2x/discord-logo-discord-icon-transparent-free-png.png"
+    },
+    {
+      "name": "email",
+      "url": "mailto:xtrzakir1@gmail.com",
+      "icon": "https://i.pinimg.com/originals/b9/65/ee/b965eefebb76fab1899e2c651e22d220.jpg"
+    }
+  ],
+  "site": {
+    "title": "Zakir",
+    "titleTypewriter": "Zakir Gamer",
+    "favicon": "https://media.discordapp.net/attachments/1255692212717752513/1364102217426272356/white_crown.gif",
+    "background": {
+      "type": "video",
+      "video": "videos/video.mp4",
+      "image": "images/background.jpg"
+    },
+    "bannerImage": "images/banner.png",
+    "profileDecoration": "images/decoration.webp",
+    "effects": {
+      "snow": true,
+      "card3D": true,
+      "cursorFollower": true,
+      "stars": true,
+      "musicVisualizer": true,
+      "typewriter": true
+    },
+    "ui": { "viewCount": 999, "onlineStatus": true },
+    "layout": "vertical"
+  }
+}
